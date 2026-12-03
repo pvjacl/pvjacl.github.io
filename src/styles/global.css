@@ -159,6 +159,9 @@ hr {
     font-size: 1.5rem;
     margin-bottom:2rem;
 }
+.side-by-side {
+	display:flex;
+}
 .quote {
 	background-color:rgba(var(--navigation-background), 50%);
 	font-family: Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
