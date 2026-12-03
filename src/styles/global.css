@@ -197,6 +197,12 @@ hr {
 	border-radius: 1rem;
 	margin-bottom: 1.5rem;
 }
+.gallery-layout .card {
+	padding: 0.5rem 2rem;
+	border: 2pt solid darkgreen;
+	border-radius: 1rem;
+	margin-bottom: 1.5rem;
+}
 .card p {
 	margin-bottom: 0.5rem;
 }
